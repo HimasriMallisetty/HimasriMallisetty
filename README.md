@@ -1,186 +1,170 @@
 <div align="center">
 
-<!-- Animated typing banner -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2F855A&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Himasri+Mallisetty;Python+Backend+Developer;AI%2FML+%26+Generative+AI;Open+to+Backend+%2F+GenAI+Opportunities" alt="Typing SVG" />
+<img src="https://skillicons.dev/icons?i=py,django,flask,tensorflow,sklearn,mysql,aws,jenkins,linux,bash,git,github,java,html,css,vscode&perline=8" width="80%" alt="Technologies I work with" />
 
-<br/>
+# Hi, I’m Himasri Mallisetty
 
-<a href="https://www.linkedin.com/in/himasri-m-161179311/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-2F855A?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:himasrimallisetty2004@gmail.com">
-  <img src="https://img.shields.io/badge/Email-2F855A?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+**I build backend systems that replace manual work, with Python and AI.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Python+Backend+Developer+(Django+%C2%B7+Flask);%F0%9F%A7%A0+AI%2FML+%26+Generative+AI;%F0%9F%9A%80+99.7%25+KYC+compliance+accuracy" alt="Python Backend and AI/ML Developer" />
+
+<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-000000?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/himasri-m-161179311/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:himasrimallisetty2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-REACH_OUT-C93B3B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=HimasriMallisetty&label=PROFILE+VIEWS&color=2ecc71&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/badge/OPEN_TO-BACKEND_%26_GENAI_ROLES-44CC11?style=for-the-badge" alt="Open to backend and GenAI roles" />
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2F855A&height=2" width="100%" alt="" />
 
-## 🧠 About Me
+## 👩‍💻 About Me
 
-I'm a **Python Backend and AI/ML Developer** with **1 year 9 months** of hands-on experience across employment and freelance projects, spanning KYC verification automation, ERP data synchronization and Generative AI applications. I hold a B.Tech in Artificial Intelligence & Machine Learning from Bapatla Women's Engineering College (CGPA 9.2/10).
+<table>
+<tr>
+<td width="65%" valign="top">
+<p>I’m <b>Himasri Mallisetty</b>, a Python Backend and AI/ML Developer from Andhra Pradesh, India, with <b>1 year 9 months</b> of hands-on experience.</p>
+<p>I’ve worked on KYC verification automation, ERP data synchronization and Generative AI applications, both in a company and as a freelancer.</p>
+</td>
+<td width="35%" align="center">
+<h3>99.7%</h3>compliance accuracy
+<h3>70%</h3>less manual effort
+<h3>3 days → 4 hrs</h3>onboarding time
+</td>
+</tr>
+</table>
 
-- 🎯 **Career Goal:** Actively seeking **Python / Backend / GenAI** roles where I can build production-grade systems.
-- 💡 **Interests:** GenAI-powered tools · Open-source contribution · Machine learning research · AI in fintech
-- ⚡ **Impact:** 99.7% compliance accuracy and 70% less manual verification effort
-- 🌍 **Open to relocation**
+```python
+developer = {
+    "name": "Himasri Mallisetty",
+    "location": "Andhra Pradesh, India",
+    "education": "B.Tech AI & ML (2022-2026), CGPA 9.2/10",
+    "role": "Python Backend Developer @ Cloudrick Software Solutions",
+    "languages": ["Python", "SQL", "Java"],
+    "backend": ["Django", "Flask", "REST APIs"],
+    "ai_ml": ["TensorFlow", "Scikit-learn", "Pandas", "NumPy", "Generative AI"],
+    "devops": ["AWS", "Jenkins", "Linux", "Git"],
+    "status": "Open to Backend and GenAI roles, happy to relocate",
+}
+```
 
----
+## 🛠️ Tech Stack
+
+<div align="center">
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=py,java,html,css" alt="Python, Java, HTML, CSS" /></td></tr>
+<tr><td><b>Backend &amp; Integration</b></td><td><img src="https://skillicons.dev/icons?i=django,flask" alt="Django, Flask" /> <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge" alt="REST API" /> <img src="https://img.shields.io/badge/TALEND-FF6D70?style=for-the-badge" alt="Talend" /></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></td></tr>
+<tr><td><b>AI / ML</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="TensorFlow, Scikit-learn" /> <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /></td></tr>
+<tr><td><b>DevOps &amp; Tooling</b></td><td><img src="https://skillicons.dev/icons?i=aws,jenkins,linux,bash,git,github,vscode" alt="AWS, Jenkins, Linux, Bash, Git, GitHub, VS Code" /></td></tr>
+</table>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2F855A&height=2" width="100%" alt="" />
+
+## 🏆 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🔐 Edge KYC Platform</h3>
+<p align="center"><i>Verification automation</i></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/REST_APIs-2F855A?style=flat-square" alt="REST APIs" /></p>
+<ul><li>Configurable rule-based verification workflows</li><li>99.7% compliance accuracy, 70% less manual work</li><li>Credit-based billing and audit trails</li></ul>
+<p align="center"><a href="https://github.com/HimasriMallisetty/Edge-KYC-Platform"><b>→ View Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🔄 Tally ERP Cloud Sync</h3>
+<p align="center"><i>Company project</i></p>
+<p align="center"><img src="https://img.shields.io/badge/XML-E36209?style=flat-square" alt="XML" /> <img src="https://img.shields.io/badge/WebSockets-333333?style=flat-square" alt="WebSockets" /></p>
+<ul><li>Two-way sync with conflict resolution</li><li>50,000+ transactions processed monthly</li><li>Alerts cut from minutes to under 2 seconds</li></ul>
+<p align="center"><i>Private company code</i></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🤖 Generative AI Agent</h3>
+<p align="center"><i>Company project</i></p>
+<p align="center"><img src="https://img.shields.io/badge/LLMs-6F42C1?style=flat-square" alt="LLMs" /> <img src="https://img.shields.io/badge/Prompt_Engineering-333333?style=flat-square" alt="Prompt Engineering" /></p>
+<ul><li>Automated content generation and data processing</li><li>Prompts designed for accuracy and consistency</li><li>Integrated into internal apps through APIs</li></ul>
+<p align="center"><i>Private company code</i></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🛡️ Cyberbullying Detection</h3>
+<p align="center"><i>Tweet classification web app</i></p>
+<p align="center"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></p>
+<ul><li>Voting classifier: Naive Bayes, SVM, Logistic Regression, Decision Tree</li><li>Real-time analysis with authentication</li></ul>
+<p align="center"><a href="https://github.com/HimasriMallisetty/cyberbullying-tweets"><b>→ View Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🩺 COVID-19 Diagnosis</h3>
+<p align="center"><i>X-ray image classification</i></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square" alt="Deep Learning" /></p>
+<ul><li>Ensemble model using transfer learning</li><li>Data augmentation and model averaging</li></ul>
+<p align="center"><a href="https://github.com/HimasriMallisetty/covid19-detection"><b>→ View Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">📄 Research Publications</h3>
+<p align="center"><i>Two published papers</i></p>
+<p align="center"><img src="https://img.shields.io/badge/Scopus-E36209?style=flat-square" alt="Scopus" /> <img src="https://img.shields.io/badge/IJRASET-2F855A?style=flat-square" alt="IJRASET" /></p>
+<ul><li>Cyberbullying detection system (Scopus-indexed)</li><li>Crowd and safety monitoring (IJRASET)</li></ul>
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2F855A&height=2" width="100%" alt="" />
 
 ## 💼 Experience
 
-### Python Backend Developer · Cloudrick Software Solutions
-*April 2025 – Present*
-- Build backend systems and AI-driven automation for compliance verification, ERP data sync and GenAI workflows
-- Deliver solutions from data processing through deployment using Python, Django/Flask and REST APIs
+### 🚀 Python Backend Developer — *Cloudrick Software Solutions*
+`Apr 2025 - Present`
+- Build backend systems and AI-driven automation for compliance, ERP sync and GenAI workflows
+- Deliver solutions from data processing through deployment
 
-### Freelance AI/ML Developer · Self-Employed
-*March 2025 – April 2026*
-- Applied machine learning models to real-world client problems
-- Worked directly with clients to understand requirements and adjust solutions
+### 🧑‍💻 Freelance AI/ML Developer — *Self-Employed*
+`Mar 2025 - Apr 2026`
+- Applied machine learning to real-world client problems
+- Worked directly with clients on requirements
 
----
+## 🎓 Education
 
-## 🛠️ Technical Skills
+**B.Tech, Artificial Intelligence & Machine Learning**
+Bapatla Women’s Engineering College · `2022 - 2026` · CGPA 9.2/10
 
-**Languages**
+**Certifications:** Cloud Computing and Computer Vision (IIT Kharagpur) · AWS and Python (Mindluster) · AWS-powered DevOps with Git, Docker · Prompt Engineering (AWS) · Data Analytics Simulation (Deloitte)
 
-![Python](https://img.shields.io/badge/Python-D4A017?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-D4A017?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-D4A017?style=flat-square&logo=openjdk&logoColor=white)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS_(Basic)-D4A017?style=flat-square&logo=html5&logoColor=white)
+**Achievements:** 110-day GeeksforGeeks streak · HackerRank Gold Badge · A++ in Python Developer Quiz
 
-**Backend & Integration**
-
-![Django](https://img.shields.io/badge/Django-D4A017?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-D4A017?style=flat-square&logo=flask&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-D4A017?style=flat-square)
-![Talend](https://img.shields.io/badge/Talend-D4A017?style=flat-square&logo=talend&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-D4A017?style=flat-square&logo=json&logoColor=white)
-![XML](https://img.shields.io/badge/XML-D4A017?style=flat-square)
-
-**Machine Learning & GenAI**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-D4A017?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-D4A017?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-D4A017?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-D4A017?style=flat-square&logo=numpy&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-D4A017?style=flat-square)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-D4A017?style=flat-square&logo=mysql&logoColor=white)
-![RDBMS](https://img.shields.io/badge/RDBMS-D4A017?style=flat-square)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-2F855A?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-2F855A?style=flat-square)
-![Jenkins](https://img.shields.io/badge/Jenkins-2F855A?style=flat-square&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-2F855A?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-2F855A?style=flat-square&logo=gnubash&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-2F855A?style=flat-square)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-2F855A?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS_Code-2F855A?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-2F855A?style=flat-square&logo=jupyter&logoColor=white)
-
-**Concepts & Domain:** Object-Oriented Design · Design Patterns · Data Structures & Algorithms · Financial Applications
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 [Edge KYC Platform](https://github.com/HimasriMallisetty/Edge-KYC-Platform)
-Configurable rule-based verification workflows with credit-based billing and audit trails. Cut customer onboarding from 3 days to 4 hours.
-**Tech Stack:** Python, Rule-based Verification, REST APIs
-
-### 🔹 Tally Desktop Application
-Bidirectional sync between Tally ERP and cloud databases, processing 50,000+ transactions monthly with real-time alerts in under 2 seconds.
-**Tech Stack:** XML Parsing, WebSockets, Cloud Database
-
-### 🔹 Generative AI Agent
-LLM-based content generation and data processing, integrated into internal applications through APIs.
-**Tech Stack:** LLMs, Prompt Engineering, APIs
-
-### 🔹 [Cyberbullying Tweet Detection](https://github.com/HimasriMallisetty/cyberbullying-tweets)
-Django web app using a voting classifier for real-time tweet analysis.
-**Tech Stack:** Python, Django, Scikit-learn, Pandas, NLTK, MySQL
-
-### 🔹 [COVID-19 Diagnostic System](https://github.com/HimasriMallisetty/covid19-detection)
-Ensemble deep learning model using transfer learning for X-ray image classification.
-**Tech Stack:** Python, Deep Learning, Jupyter Notebook
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2F855A&height=2" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HimasriMallisetty&show_icons=true&theme=github_dark_dimmed&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimasriMallisetty&layout=compact&theme=github_dark_dimmed&hide_border=true" />
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HimasriMallisetty&show_icons=true&bg_color=0d1117&title_color=2ecc71&icon_color=2ecc71&text_color=ffffff&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimasriMallisetty&layout=compact&bg_color=0d1117&title_color=2ecc71&text_color=ffffff&hide_border=true" alt="Top languages" />
 </div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/HimasriMallisetty/HimasriMallisetty/output/snake.svg" width="100%" alt="Contribution snake" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2F855A&height=2" width="100%" alt="" />
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=HimasriMallisetty&theme=gruvbox&hide_border=true" />
+## 📬 Contact
 
-</div>
+<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-000000?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/himasri-m-161179311/"><img src="https://img.shields.io/badge/LINKEDIN-HIMASRI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:himasrimallisetty2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HIMASRI-C93B3B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
----
+📍 Andhra Pradesh, India
 
-## 🏆 Achievements & Certifications
-
-- 🎓 B.Tech in AI & Machine Learning, Bapatla Women's Engineering College (2022 – 2026, CGPA 9.2/10)
-- 🔥 110-day coding streak on GeeksforGeeks
-- 🥇 Gold Badge on HackerRank
-- ⭐ A++ in Python Developer Quiz
-- ☁️ AWS and Python, Mindluster
-- ☁️ Cloud Computing, IIT Kharagpur
-- 👁️ Computer Vision and Image Processing, IIT Kharagpur
-- 🐳 AWS-powered DevOps with Git, Docker
-- 📊 Data Analytics Job Simulation, Deloitte
-- 🤖 Foundations of Prompt Engineering, AWS
-
----
-
-## 📚 Currently Learning
-
-- 🧩 LLM/GenAI Tooling & Agents
-- ☁️ MLOps / Cloud Deployment
-
----
-
-## 🤝 Open to Collaborate On
-
-- 🌐 Open-source projects
-- 💼 Freelance opportunities
-- 🔬 Research projects
-- 🚀 Startup ideas
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/himasri-m-161179311/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-2F855A?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:himasrimallisetty2004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-2F855A?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-<div align="center">
-
-*⭐️ Thanks for stopping by — always open to interesting conversations about Python, GenAI, and backend engineering!*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,100:2ECC71&height=120&section=footer" alt="" />
 
 </div>
