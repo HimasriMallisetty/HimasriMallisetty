@@ -1,161 +1,104 @@
 <div align="center">
 
-<!-- Animated typing banner — edit the text on the right side of "lines=" to change what it types -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2F855A&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Himasri+Mallisetty;Python+Backend+Developer;GenAI+%26+Machine+Learning+Enthusiast;Open+to+Backend+%2F+GenAI+Opportunities" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:2F855A&height=200&section=header&text=Himasri%20Mallisetty&fontColor=ffffff&fontSize=48&desc=Python%20Backend%20%26%20AI%2FML%20Developer&descAlignY=60" alt="Himasri Mallisetty, Python Backend and AI/ML Developer" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F855A&center=true&vCenter=true&width=650&lines=I+build+backends+that+replace+manual+work;Django+%7C+Flask+%7C+REST+APIs;Machine+Learning+%26+Generative+AI;Open+to+Backend+%2F+GenAI+roles" alt="What I do" />
 
-<!-- Social / contact badges — UPDATE ME if any links change -->
-<a href="https://www.linkedin.com/in/himasri-m-161179311/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-2F855A?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:himasrimallisetty2004@gmail.com">
-  <img src="https://img.shields.io/badge/Email-2F855A?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<!-- UPDATE ME: add your resume link here once ready, e.g.
-<a href="YOUR_RESUME_URL" target="_blank">
-  <img src="https://img.shields.io/badge/Resume-2F855A?style=for-the-badge&logo=readdotcv&logoColor=white" />
-</a>
--->
+<p>
+<a href="https://www.linkedin.com/in/himasri-m-161179311/"><img src="https://img.shields.io/badge/LinkedIn-2F855A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:himasrimallisetty2004@gmail.com"><img src="https://img.shields.io/badge/Email-2F855A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/"><img src="https://img.shields.io/badge/Portfolio-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 </div>
 
-<br/>
+## ⚡ Impact at a Glance
+
+<div align="center">
+
+| 🎯 99.7% | 📉 70% | ⏱️ 3 days → 4 hours | 🔄 50,000+ |
+|:---:|:---:|:---:|:---:|
+| Compliance accuracy | Less manual verification | Customer onboarding | Transactions a month |
+
+</div>
 
 ## 🧠 About Me
 
-I'm a **Python Backend Developer** and 2026 graduate in Artificial Intelligence & Machine Learning from Bapatla Women's Engineering College (CGPA 9.2/10), based in Andhra Pradesh, India. My experience comes from a software developer internship at **T Machine Software Solutions**, where I built a rule-based Edge KYC verification platform, worked on ERP-to-cloud data sync for a Tally desktop application, and integrated LLM/GenAI APIs into workflow automation tools.
+Python Backend and AI/ML Developer with **1 year 9 months** of hands-on experience in KYC automation, ERP data synchronization and Generative AI. B.Tech in AI & ML, CGPA **9.2/10**. Open to relocation.
 
-- 🎯 **Career Goal:** Actively seeking **Python / Backend / GenAI** roles where I can build production-grade systems and work hands-on with LLM-powered tooling.
-- 💡 **Interests:** Building GenAI-powered tools · Open-source contribution · Machine learning research · AI in fintech
-- ⚡ **Fun Fact:** I enjoy exploring emerging technologies and love building small projects to experiment with new ideas, especially in AI and quantum computing.
-- 🌍 **Open to relocation** internationally — currently authorized to work in Australia, Singapore, China, and the EU/Europe.
+## 💼 Experience
 
----
+**Python Backend Developer · Cloudrick Software Solutions** `Apr 2025 – Present`
+- Build backend systems and AI-driven automation with Python, Django/Flask and REST APIs
+- Deliver solutions from data processing through deployment
 
-## 🛠️ Technical Skills
+**Freelance AI/ML Developer** `Mar 2025 – Apr 2026`
+- Applied machine learning to client problems, working directly with clients
 
-**Languages**
+## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-D4A017?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-D4A017?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-D4A017?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-D4A017?style=flat-square&logo=cplusplus&logoColor=white)
+<div align="center">
 
-**Backend**
+<img src="https://skillicons.dev/icons?i=py,java,django,flask,tensorflow,sklearn,mysql,html,css" alt="Python, Java, Django, Flask, TensorFlow, Scikit-learn, MySQL, HTML, CSS" />
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,jenkins,linux,bash,git,vscode" alt="AWS, Jenkins, Linux, Bash, Git, VS Code" />
 
-![Django](https://img.shields.io/badge/Django-D4A017?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-D4A017?style=flat-square&logo=flask&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-D4A017?style=flat-square&logo=fastapi&logoColor=white)
+**Also:** Pandas · NumPy · Generative AI · Talend · ServiceNow · JSON/XML · SSH · Design Patterns · DSA
 
-**Machine Learning & GenAI**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-D4A017?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-D4A017?style=flat-square&logo=scikitlearn&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-D4A017?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-D4A017?style=flat-square&logo=pandas&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM%2FGenAI_APIs-D4A017?style=flat-square&logo=openai&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-D4A017?style=flat-square&logo=mysql&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-2F855A?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-2F855A?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2F855A?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-2F855A?style=flat-square&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-2F855A?style=flat-square&logo=linux&logoColor=white)
-
----
+</div>
 
 ## 🚀 Featured Projects
 
-### 🔹 [Edge-KYC-Platform](https://github.com/HimasriMallisetty/Edge-KYC-Platform)
-A rule-based digital KYC (Know Your Customer) verification platform built to automate identity and document verification workflows, reducing manual review effort.
-**Tech Stack:** Python, Rule-based Verification Engine, REST APIs
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔐 Edge KYC Platform</h3>
+<p>Rule-based verification workflows with credit-based billing and audit trails.</p>
+<p><code>Python</code> <code>REST APIs</code></p>
+<a href="https://github.com/HimasriMallisetty/Edge-KYC-Platform">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🔄 Tally ERP Cloud Sync</h3>
+<p>Two-way sync with conflict resolution and alerts in under 2 seconds.</p>
+<p><code>XML</code> <code>WebSockets</code></p>
+<i>Company project</i>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🛡️ Cyberbullying Detection</h3>
+<p>Django app that classifies tweets using a voting classifier.</p>
+<p><code>Django</code> <code>Scikit-learn</code> <code>NLTK</code> <code>MySQL</code></p>
+<a href="https://github.com/HimasriMallisetty/cyberbullying-tweets">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🩺 COVID-19 X-ray Diagnosis</h3>
+<p>Ensemble deep learning model using transfer learning.</p>
+<p><code>Python</code> <code>Deep Learning</code> <code>Jupyter</code></p>
+<a href="https://github.com/HimasriMallisetty/covid19-detection">View code →</a>
+</td>
+</tr>
+</table>
 
-### 🔹 [AI-code-Review-Platform](https://github.com/HimasriMallisetty/AI-code-Review-Platform)
-An AI-assisted code review tool that analyzes code quality, flags potential issues, and suggests improvements using LLM-powered automation.
-**Tech Stack:** Python, PowerShell, LLM/GenAI APIs
-
-### 🔹 [covid19-detection](https://github.com/HimasriMallisetty/covid19-detection)
-A machine learning project for detecting COVID-19 patterns from medical data using classification models, built and evaluated in Jupyter notebooks.
-**Tech Stack:** Python, Jupyter Notebook, Scikit-learn, TensorFlow
-
-<!-- UPDATE ME: add Live Demo badges under any project once you have a hosted link, e.g.
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2F855A?style=flat-square&logo=vercel&logoColor=white)](YOUR_DEMO_URL)
--->
-
----
+**Also at work:** a Generative AI agent for content generation and data processing, integrated into internal applications through APIs.
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HimasriMallisetty&show_icons=true&theme=github_dark_dimmed&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimasriMallisetty&layout=compact&theme=github_dark_dimmed&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HimasriMallisetty&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimasriMallisetty&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 
 </div>
 
-<div align="center">
+## 🏆 Achievements
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=HimasriMallisetty&theme=gruvbox&hide_border=true" />
+- 🔥 110-day coding streak on GeeksforGeeks
+- 🥇 Gold Badge on HackerRank
+- ⭐ A++ in Python Developer Quiz
 
-</div>
+## 📜 Certifications
 
----
+Cloud Computing and Computer Vision & Image Processing (IIT Kharagpur) · AWS and Python (Mindluster) · AWS-powered DevOps with Git, Docker · Foundations of Prompt Engineering (AWS) · Data Analytics Job Simulation (Deloitte)
 
-## 🏆 Achievements & Certifications
-
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning — Bapatla Women's Engineering College (CGPA 9.2/10, 2026)
-- ☁️ AWS and Python — Mindluster
-- ☁️ Cloud Computing — IIT Kharagpur
-- 👁️ Computer Vision and Image Processing
-- 🐳 AWS-powered DevOps with Git, Docker
-- 📊 Data Analytics Job Simulation — Deloitte
-- 🤖 Foundations of Prompt Engineering — AWS
-
----
-
-## 📚 Currently Learning
-
-- 🧩 LLM/GenAI Tooling & Agents
-- ☁️ MLOps / Cloud Deployment
-
----
-
-## 🤝 Open to Collaborate On
-
-- 🌐 Open-source projects
-- 💼 Freelance opportunities
-- 🔬 Research projects
-- 🚀 Startup ideas
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/himasri-m-161179311/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-2F855A?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:himasrimallisetty2004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-2F855A?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://himasri-mallisetty-7yxb0oy.gamma.site/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-<div align="center">
-
-*⭐️ Thanks for stopping by — always open to interesting conversations about Python, GenAI, and backend engineering!*
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:2F855A&height=100&section=footer" alt="" />
