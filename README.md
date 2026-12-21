@@ -24,13 +24,21 @@
 <table>
 <tr>
 <td width="65%" valign="top">
-<p>I’m <b>Himasri Mallisetty</b>, a Python Backend and AI/ML Developer from Andhra Pradesh, India, with <b>1 year 9 months</b> of hands-on experience.</p>
-<p>I’ve worked on KYC verification automation, ERP data synchronization and Generative AI applications, both in a company and as a freelancer.</p>
+<p>I’m <b>Himasri Mallisetty</b>, a Python Backend and AI/ML Developer from Andhra Pradesh, India, with <b>1 year 9 months</b> of hands-on experience across employment and freelance work.</p>
+<p>I enjoy turning slow, manual processes into reliable software. I’ve built KYC verification workflows, synced Tally ERP data with cloud databases, and integrated <b>Generative AI</b> into internal applications.</p>
+<p>My core tools are <b>Python, Django, Flask, SQL and REST APIs</b>, along with TensorFlow and Scikit-learn for machine learning. I like taking a solution all the way from data processing to deployment.</p>
+<ul>
+<li>🔭 <b>Working on:</b> backend systems and AI-driven automation at Cloudrick Software Solutions</li>
+<li>🌱 <b>Learning:</b> LLM agents, MLOps and cloud deployment</li>
+<li>💡 <b>Interested in:</b> AI in fintech and technology with social impact, especially for farming and underserved communities</li>
+<li>🤝 <b>Open to:</b> Backend and GenAI roles, freelance work, research collaborations and relocation</li>
+</ul>
 </td>
 <td width="35%" align="center">
 <h3>99.7%</h3>compliance accuracy
 <h3>70%</h3>less manual effort
 <h3>3 days → 4 hrs</h3>onboarding time
+<h3>50,000+</h3>transactions a month
 </td>
 </tr>
 </table>
