@@ -62,8 +62,8 @@ developer = {
 <div align="center">
 <table>
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=py,java,html,css" alt="Python, Java, HTML, CSS" /></td></tr>
-<tr><td><b>Backend &amp; Integration</b></td><td><img src="https://skillicons.dev/icons?i=django,flask" alt="Django, Flask" /> <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge" alt="REST API" /> <img src="https://img.shields.io/badge/TALEND-FF6D70?style=for-the-badge" alt="Talend" /></td></tr>
-<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></td></tr>
+<tr><td><b>Backend &amp; Integration</b></td><td><img src="https://skillicons.dev/icons?i=django,flask" alt="Django, Flask" /> <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge" alt="REST API" /> <img src="https://img.shields.io/badge/SOCKET.IO-000000?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/TALEND-FF6D70?style=for-the-badge" alt="Talend" /></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" alt="MySQL, MongoDB, PostgreSQL" /></td></tr>
 <tr><td><b>AI / ML</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="TensorFlow, Scikit-learn" /> <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /></td></tr>
 <tr><td><b>DevOps &amp; Tooling</b></td><td><img src="https://skillicons.dev/icons?i=aws,jenkins,linux,bash,git,github,vscode" alt="AWS, Jenkins, Linux, Bash, Git, GitHub, VS Code" /></td></tr>
 </table>
